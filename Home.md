@@ -45,14 +45,17 @@ However, it's important to note that the Smart Anti-Phishing Tool app idea is a 
 The Smart Anti-Phishing Tool app idea involves the use of several languages and technologies. Here are some of the languages and technologies that can be used:
 -> Languages used 
 1.	Python: Python is a popular programming language used in machine learning and data science. It can be used to preprocess and analyze the 
-
-dataset of phishing emails and train the machine learning models.
-2.	Java or Swift: Java and Swift are popular programming languages for mobile app development on the Android and iOS platforms, respectively. One of these languages can be used to develop the Smart Anti-Phishing Tool app.
-3.	Machine Learning Libraries: Python libraries such as Scikit-learn, Keras, and TensorFlow can be used to develop the machine learning models that detect phishing attempts in the emails.
+        dataset of phishing emails and train the machine learning models.
+2.	Java or Swift: Java and Swift are popular programming languages for mobile app development on the Android and iOS platforms, respectively. 
+        One of these languages can be used to develop the Smart Anti-Phishing Tool app.
+3.	Machine Learning Libraries: Python libraries such as Scikit-learn, Keras, and TensorFlow can be used to develop the machine learning 
+        models that detect phishing attempts in the emails.
 4.	Email API: An email API such as Gmail API or Microsoft Graph API can be used to retrieve the emails from the user's email account.
-5.	Cloud Services: Cloud services such as Amazon Web Services (AWS) or Microsoft Azure can be used to store and process the data used by the app, such as the dataset of phishing emails and the trained machine learning models.
-6.	Cybersecurity Libraries: There are several cybersecurity libraries available in Python, such as Nmap, OpenVAS, and OWASP ZAP, that can be used to test the security of the app and ensure that it is not vulnerable to attacks.
-Note that the exact technologies and languages used in the development of the Smart Anti-Phishing Tool app may vary depending on the specific requirements and preferences of the development team.
+5.	Cloud Services: Cloud services such as Amazon Web Services (AWS) or Microsoft Azure can be used to store and process the data used by the 
+        app, such as the dataset of phishing emails and the trained machine learning models.
+6.	Cybersecurity Libraries: There are several cybersecurity libraries available in Python, such as Nmap, OpenVAS, and OWASP ZAP, that can be 
+        used to test the security of the app and ensure that it is not vulnerable to attacks.
+Note, that the exact technologies and languages used in the development of the Smart Anti-Phishing Tool app may vary depending on the specific requirements and preferences of the development team.
 
 [Smart Anti-Phishing Tool.docx](https://github.com/coderharsh777/pattern/files/11007696/Smart.Anti-Phishing.Tool.docx)
 
